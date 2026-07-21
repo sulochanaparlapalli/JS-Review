@@ -1,0 +1,18 @@
+1. let, var, const
+2. data types
+3. control flow statements
+4. loops
+5. functions
+6. objects
+7. callbacks
+8. arrow functions
+9. promises
+10. scope
+11. closures
+12. arrays
+13. call stack, callback queue, event loop
+14. strings
+15. hoisting
+16. Higher Order functions
+17. async/await
+18. DOM
